@@ -1,0 +1,68 @@
+/* Design tokens
+   ---------------------------------------------------------------
+   Subject: a merchant-facing analytics dashboard for shoppable
+   video. The signature idea is the video *scrubber* — the thin
+   progress bar under a playing clip — reused as the visual
+   language for conversion rate, so the one number merchants care
+   about most reads like footage of their own funnel playing out.
+------------------------------------------------------------------ */
+:root {
+  --ink: #14151a;
+  --ink-soft: #2a2c35;
+  --paper: #f7f5f0;
+  --paper-dim: #eeece4;
+  --line: #dedad0;
+  --signal: #ff5a36; /* record / live accent, used sparingly */
+  --success: #3fa796; /* conversion accent */
+  --muted: #6f7080;
+
+  --font-display: "Fraunces", "Iowan Old Style", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--signal);
+  color: var(--paper);
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}

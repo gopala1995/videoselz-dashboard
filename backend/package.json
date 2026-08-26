@@ -1,0 +1,17 @@
+{
+  "name": "videoselz-dashboard-backend",
+  "version": "1.0.0",
+  "description": "Shoppable Video Analytics Dashboard - API",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node db.js --seed-only"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

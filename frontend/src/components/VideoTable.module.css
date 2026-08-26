@@ -1,0 +1,127 @@
+.status {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--muted);
+  padding: 32px 0;
+}
+
+.tableWrap {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table thead th {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 500;
+  padding: 14px 16px;
+  background: var(--paper-dim);
+  border-bottom: 1px solid var(--line);
+}
+
+.table tbody td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.num {
+  text-align: right;
+}
+
+.videoTitle {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.productName {
+  display: block;
+  font-weight: 500;
+}
+
+.productPrice {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.metric {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The signature element: conversion rate rendered like a video
+   scrubber, so the funnel's health reads at a glance the same way
+   playback progress does. */
+.scrubber {
+  position: relative;
+  width: 140px;
+  height: 22px;
+  background: var(--paper-dim);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+
+.scrubberFill {
+  position: absolute;
+  inset: 0;
+  width: 0%;
+  background: var(--success);
+  transition: width 0.4s ease;
+}
+
+.scrubberValue {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  padding: 0 10px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+
+@keyframes rowFlash {
+  0% {
+    background-color: rgba(255, 90, 54, 0.16);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+.flash td {
+  animation: rowFlash 900ms ease-out;
+}
+
+@media (max-width: 640px) {
+  .table {
+    font-size: 13px;
+  }
+  .scrubber {
+    width: 100px;
+  }
+}
